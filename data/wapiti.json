@@ -2,6 +2,26 @@
   {
     "tool_id": "wapiti",
     "tool_name": "Wapiti",
+    "version": "3.3.5",
+    "published_at": "2026-11-23T12:22:29Z",
+    "url": "https://github.com/wapiti-scanner/wapiti/releases/tag/3.3.5",
+    "summary": "3.3.5",
+    "body": "## What's Changed\r\n* fix(cli): fall back to an ASCII banner when the output cannot encode it by @devl00p in https://github.com/wapiti-scanner/wapiti/pull/847\r\n* fix(headless): click on buttons and wait for the requests they send by @devl00p in https://github.com/wapiti-scanner/wapiti/pull/848\r\n* feat(headless): fill forms and open modals so JS-only forms are crawled by @devl00p in https://github.com/wapiti-scanner/wapiti/pull/849\r\n* fix(htp): rebuild the database from the new HashThePlanet release format by @devl00p in https://github.com/wapiti-scanner/wapiti/pull/851\r\n* fix(packaging): only ship wapitiCore in the wheel by @yarrrly in https://github.com/wapiti-scanner/wapiti/pull/852\r\n* ci: run the unit tests on Ubuntu 26.04 with the PHP of the distribution by @devl00p in https://github.com/wapiti-scanner/wapiti/pull/853\r\n* chore: prepare release 3.3.5 by @devl00p in https://github.com/wapiti-scanner/wapiti/pull/854\r\n\r\n## New Contributors\r\n* @yarrrly made their first contribution in https://github.com/wapiti-scanner/wapiti/pull/852\r\n\r\n**Full Changelog**: https://github.com/wapiti-scanner/wapiti/compare/3.3.4...3.3.5",
+    "category": "feature"
+  },
+  {
+    "tool_id": "wapiti",
+    "tool_name": "Wapiti",
+    "version": "3.3.4",
+    "published_at": "2026-11-22T14:13:45Z",
+    "url": "https://github.com/wapiti-scanner/wapiti/releases/tag/3.3.4",
+    "summary": "3.3.4",
+    "body": "## What's Changed\r\n* feat(crawler): replace mitmproxy with a built-in intercepting proxy by @devl00p in https://github.com/wapiti-scanner/wapiti/pull/844\r\n* chore: prepare release 3.3.4 by @devl00p in https://github.com/wapiti-scanner/wapiti/pull/845\r\n\r\n\r\n**Full Changelog**: https://github.com/wapiti-scanner/wapiti/compare/3.3.3...3.3.4",
+    "category": "feature"
+  },
+  {
+    "tool_id": "wapiti",
+    "tool_name": "Wapiti",
     "version": "3.3.3",
     "published_at": "2026-11-19T14:30:05Z",
     "url": "https://github.com/wapiti-scanner/wapiti/releases/tag/3.3.3",
