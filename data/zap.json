@@ -2,6 +2,26 @@
   {
     "tool_id": "zap",
     "tool_name": "OWASP ZAP",
+    "version": "w2026-12-03",
+    "published_at": "2026-12-03T17:27:42Z",
+    "url": "https://github.com/zaproxy/zaproxy/releases/tag/w2026-12-03",
+    "summary": "w2026-12-03",
+    "body": "| File | Checksum (SHA-256) |\r\n|---|---|\r\n| [ZAP_WEEKLY_D-2026-12-03.zip](https://github.com/zaproxy/zaproxy/releases/download/w2026-12-03/ZAP_WEEKLY_D-2026-12-03.zip) | `a64ac0ec88d9808e2105fb3b7366a70425c6600b5218ea038b7fd28b3dab4d24` |\r\n",
+    "category": "feature"
+  },
+  {
+    "tool_id": "zap",
+    "tool_name": "OWASP ZAP",
+    "version": "v2.17.1",
+    "published_at": "2026-11-29T16:02:47Z",
+    "url": "https://github.com/zaproxy/zaproxy/releases/tag/v2.17.1",
+    "summary": "v2.17.1",
+    "body": "Release notes: https://www.zaproxy.org/docs/desktop/releases/2.17.1/\r\n",
+    "category": "feature"
+  },
+  {
+    "tool_id": "zap",
+    "tool_name": "OWASP ZAP",
     "version": "w2026-11-25",
     "published_at": "2026-11-25T17:27:41Z",
     "url": "https://github.com/zaproxy/zaproxy/releases/tag/w2026-11-25",
