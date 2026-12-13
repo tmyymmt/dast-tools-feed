@@ -12,13 +12,10 @@ permissions:
   issues: write            # 失敗時の Issue 作成
 
 jobs:
-  update-and-deploy:
+  build:
     runs-on: ubuntu-latest
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -55,12 +52,27 @@ jobs:
         with:
           path: public
 
+  # デプロイは別ジョブに分離する（同一ジョブ内だとアーティファクトが
+  # 見つからず "Found 0 artifact(s)" で失敗することがあったため）
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
 
+  notify-failure:
+    needs: [build, deploy]
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
       - name: Create issue on failure
-        if: failure()
         uses: actions/github-script@v8
         with:
           script: |
