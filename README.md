@@ -107,7 +107,7 @@ Releases are categorized for easy filtering:
 
 ### Prerequisites
 
-- Python 3.11 or higher
+- Python 3.12 or higher
 
 ### Installation
 
