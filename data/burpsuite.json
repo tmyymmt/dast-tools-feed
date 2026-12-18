@@ -4,6 +4,46 @@
     "tool_name": "Burp Suite",
     "version": "2026.12.2",
     "published_at": "2026-01-01T00:00:00Z",
+    "url": "https://portswigger.net/burp/releases/dast-2026-12-2",
+    "summary": "DAST 2026.12.217 December 2026 at 11:26 UTC",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "burpsuite",
+    "tool_name": "Burp Suite",
+    "version": "2026.12.4",
+    "published_at": "2026-01-01T00:00:00Z",
+    "url": "https://portswigger.net/burp/releases/professional-community-2026-12-4",
+    "summary": "Professional / Community 2026.12.416 December 2026 at 14:38 UTC",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "burpsuite",
+    "tool_name": "Burp Suite",
+    "version": "2026.12.3",
+    "published_at": "2026-01-01T00:00:00Z",
+    "url": "https://portswigger.net/burp/releases/professional-community-2026-12-3",
+    "summary": "Professional / Community 2026.12.315 December 2026 at 10:29 UTC",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "burpsuite",
+    "tool_name": "Burp Suite",
+    "version": "2026.12.1",
+    "published_at": "2026-01-01T00:00:00Z",
+    "url": "https://portswigger.net/burp/releases/dast-2026-12-1",
+    "summary": "DAST 2026.12.115 December 2026 at 09:35 UTC",
+    "body": "",
+    "category": "feature"
+  },
+  {
+    "tool_id": "burpsuite",
+    "tool_name": "Burp Suite",
+    "version": "2026.12.2",
+    "published_at": "2026-01-01T00:00:00Z",
     "url": "https://portswigger.net/burp/releases/professional-community-2026-12-2",
     "summary": "Professional / Community 2026.12.211 December 2026 at 16:21 UTC",
     "body": "",
